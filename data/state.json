@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-05T03:28:09.877244-05:00",
+  "updated": "2026-12-05T15:55:14.125789-05:00",
   "events": {
-    "0b6204a217663af527ea8ac0@montreal-poetry-calendar": {
-      "source_id": "11b5b4f2-455c-4db9-8d62-4649bbb412f5",
-      "title": "Écrire un texte littéraire",
-      "start": "2026-12-05T10:15:00-05:00",
-      "end": "2026-12-05T12:15:00-05:00",
-      "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/ecrire-un-texte-litteraire",
-      "info_url": "https://lepointdevente.com/billets/p8u261003001",
-      "status": "CONFIRMED",
-      "source": "has-things",
-      "category": "Poetry & Literature",
-      "missing_runs": 0
-    },
     "0f96a33d296e07a19a786341@montreal-poetry-calendar": {
       "source_id": "discussion-why-music-is-genetic",
       "title": "Discussion - Why Music is Genetic",
@@ -99,6 +85,20 @@
       "category": "Poetry & Literature",
       "missing_runs": 0
     },
+    "0b6204a217663af527ea8ac0@montreal-poetry-calendar": {
+      "source_id": "11b5b4f2-455c-4db9-8d62-4649bbb412f5",
+      "title": "Écrire un texte littéraire",
+      "start": "2026-12-05T10:15:00-05:00",
+      "end": "2026-12-05T12:15:00-05:00",
+      "venue": "Bibliothèque Maisonneuve",
+      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/ecrire-un-texte-litteraire",
+      "info_url": "https://lepointdevente.com/billets/p8u261003001",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 1
+    },
     "4262166b336e7196da046db1@montreal-poetry-calendar": {
       "source_id": "1651ac60-ffa1-4cb3-83a3-bc0afdf59062",
       "title": "Shami Comedy & Poetry Night: A Fundraising Event with Habib Siam & Friends",
@@ -108,20 +108,6 @@
       "description": "Listed by Eventbrite — Montréal directory. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/shami-comedy-and-poetry-night-a-fundraising-event-with-habib-siam-and-friends",
       "info_url": "https://www.eventbrite.com/e/shami-comedy-poetry-night-a-fundraising-event-with-habib-siam-friends-tickets-2004915666730",
-      "status": "CONFIRMED",
-      "source": "has-things",
-      "category": "Poetry & Literature",
-      "missing_runs": 1
-    },
-    "c9702b129f3cdc73a8b42e8d@montreal-poetry-calendar": {
-      "source_id": "3e931bbf-6375-4bd6-9bc7-913b8b42f37d",
-      "title": "Club de lecture",
-      "start": "2026-12-04T13:30:00-05:00",
-      "end": "2026-12-04T15:30:00-05:00",
-      "venue": "Bibliothèque Saul-Bellow",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/club-de-lecture-2026-10-02",
-      "info_url": "https://lepointdevente.com/billets/ev3260904001",
       "status": "CANCELLED",
       "source": "has-things",
       "category": "Poetry & Literature",
