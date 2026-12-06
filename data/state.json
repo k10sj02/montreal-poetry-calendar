@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T03:13:21.813830-05:00",
+  "updated": "2026-12-06T15:56:36.338862-05:00",
   "events": {
+    "140af33c438e3cce2cecb0d5@montreal-poetry-calendar": {
+      "source_id": "4418",
+      "title": "2026 Read Quebec Book Fair – Poetry Lightning Round",
+      "start": "2026-12-06T12:30:00-05:00",
+      "end": "2026-12-06T14:30:00-05:00",
+      "venue": "",
+      "description": "Local poets will share tasty snippets from their new books in a fun, fast-paced and festive Lightning Round featuring some of the most current Quebec poetry in English. Authors of new books and contributors to the anthology On Occasion will give you just enough to whet your appetite for more. Stay and get your new books signed after the event.\n\nFree @ Casa d’Italia\n\nhttps://readquebec.ca/event/2026-read-quebec-book-fair/",
+      "url": "https://wherepoetsread.ca/2026-read-quebec-book-fair-poetry-lightning-round/",
+      "info_url": "https://readquebec.ca/event/2026-read-quebec-book-fair/",
+      "status": "CONFIRMED",
+      "source": "wherepoetsread",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
     "0f96a33d296e07a19a786341@montreal-poetry-calendar": {
       "source_id": "discussion-why-music-is-genetic",
       "title": "Discussion - Why Music is Genetic",
@@ -84,20 +98,6 @@
       "source": "has-things",
       "category": "Poetry & Literature",
       "missing_runs": 0
-    },
-    "0b6204a217663af527ea8ac0@montreal-poetry-calendar": {
-      "source_id": "11b5b4f2-455c-4db9-8d62-4649bbb412f5",
-      "title": "Écrire un texte littéraire",
-      "start": "2026-12-05T10:15:00-05:00",
-      "end": "2026-12-05T12:15:00-05:00",
-      "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/ecrire-un-texte-litteraire",
-      "info_url": "https://lepointdevente.com/billets/p8u261003001",
-      "status": "CANCELLED",
-      "source": "has-things",
-      "category": "Poetry & Literature",
-      "missing_runs": 2
     }
   }
 }

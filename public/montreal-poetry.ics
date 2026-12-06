@@ -7,26 +7,30 @@ X-WR-CALNAME:Montréal Poetry & Literature
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Écrire un texte littéraire
-DTSTART;TZID=America/Toronto:20261205T101500
-DTEND;TZID=America/Toronto:20261205T121500
-DTSTAMP:20261206T081321Z
-UID:0b6204a217663af527ea8ac0@montreal-poetry-calendar
+SUMMARY:2026 Read Quebec Book Fair – Poetry Lightning Round
+DTSTART;TZID=America/Toronto:20261206T123000
+DTEND;TZID=America/Toronto:20261206T143000
+DTSTAMP:20261206T205636Z
+UID:140af33c438e3cce2cecb0d5@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
-DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
- (weeks 4-6). Data: Has Things (hasthings.com).\n\nListing: https://montrea
- l.hasthings.com/events/ecrire-un-texte-litteraire\nMore information: https
- ://lepointdevente.com/billets/p8u261003001
-LOCATION:Bibliothèque Maisonneuve
-STATUS:CANCELLED
-URL:https://lepointdevente.com/billets/p8u261003001
-X-MONTREAL-LITERARY-SOURCE:has-things
+DESCRIPTION:Local poets will share tasty snippets from their new books in 
+ a fun\, fast-paced and festive Lightning Round featuring some of the most
+  current Quebec poetry in English. Authors of new books and contributors t
+ o the anthology On Occasion will give you just enough to whet your appetit
+ e for more. Stay and get your new books signed after the event.\n\nFree @ 
+ Casa d’Italia\n\nhttps://readquebec.ca/event/2026-read-quebec-book-fair/
+ \n\nListing: https://wherepoetsread.ca/2026-read-quebec-book-fair-poetry-l
+ ightning-round/\nMore information: https://readquebec.ca/event/2026-read-q
+ uebec-book-fair/
+STATUS:CONFIRMED
+URL:https://readquebec.ca/event/2026-read-quebec-book-fair/
+X-MONTREAL-LITERARY-SOURCE:wherepoetsread
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Discussion - Why Music is Genetic
 DTSTART;TZID=America/Toronto:20261211T190000
 DTEND;TZID=America/Toronto:20261211T210000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:0f96a33d296e07a19a786341@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Contributor(s): Bullerdiek\, Jörn (Author) \, Süßmuth\, Chr
@@ -76,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:Création d'un livre pop-up - INSCRIRE LES ENFANTS UNIQUEMENT
 DTSTART;TZID=America/Toronto:20261213T140000
 DTEND;TZID=America/Toronto:20261213T160000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:0af9b05889b56a9ffe2cac6a@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -92,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Club de lecture
 DTSTART;TZID=America/Toronto:20261215T183000
 DTEND;TZID=America/Toronto:20261215T203000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:f4b2fe95de3d3650554ab296@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -108,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:Des livres et des tasses
 DTSTART;TZID=America/Toronto:20261216T173000
 DTEND;TZID=America/Toronto:20261216T193000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:46e5c878106dfcb30e4a54c9@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -124,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:SESSION REWIND - POIRIER IL N'Y A PAS DE SUD...
 DTSTART;TZID=America/Toronto:20270121T190000
 DTEND;TZID=America/Toronto:20270121T210000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:9777f940c8212553d08b0f4e@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Notez que la session aura lieu le 21 janvier (et non le 19 nov
@@ -159,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:Le Livre Magique
 DTSTART;TZID=America/Toronto:20270124T150000
 DTEND;TZID=America/Toronto:20270124T170000
-DTSTAMP:20261206T081321Z
+DTSTAMP:20261206T205636Z
 UID:404a4c255226bd42186e3880@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Ticketmaster (pinned venues: Fairmount Theatre\, Th
