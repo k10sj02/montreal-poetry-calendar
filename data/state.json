@@ -1,27 +1,13 @@
 {
-  "updated": "2026-12-07T03:58:10.399108-05:00",
+  "updated": "2026-12-07T21:36:18.735117-05:00",
   "events": {
-    "140af33c438e3cce2cecb0d5@montreal-poetry-calendar": {
-      "source_id": "4418",
-      "title": "2026 Read Quebec Book Fair – Poetry Lightning Round",
-      "start": "2026-12-06T12:30:00-05:00",
-      "end": "2026-12-06T14:30:00-05:00",
-      "venue": "",
-      "description": "Local poets will share tasty snippets from their new books in a fun, fast-paced and festive Lightning Round featuring some of the most current Quebec poetry in English. Authors of new books and contributors to the anthology On Occasion will give you just enough to whet your appetite for more. Stay and get your new books signed after the event.\n\nFree @ Casa d’Italia\n\nhttps://readquebec.ca/event/2026-read-quebec-book-fair/",
-      "url": "https://wherepoetsread.ca/2026-read-quebec-book-fair-poetry-lightning-round/",
-      "info_url": "https://readquebec.ca/event/2026-read-quebec-book-fair/",
-      "status": "CONFIRMED",
-      "source": "wherepoetsread",
-      "category": "Poetry & Literature",
-      "missing_runs": 0
-    },
     "0f96a33d296e07a19a786341@montreal-poetry-calendar": {
       "source_id": "discussion-why-music-is-genetic",
-      "title": "Discussion - Why Music is Genetic",
+      "title": "CANCELLED - Discussion - Why Music is Genetic",
       "start": "2026-12-11T19:00:00-05:00",
       "end": "2026-12-11T21:00:00-05:00",
       "venue": "Librairie Résonance Bookstore, 40 Beaubien East, Montréal",
-      "description": "Contributor(s): Bullerdiek, Jörn (Author) , Süßmuth, Christine (Author) , Grönemeyer, Dietrich (Foreword by) , Darwin, Sarah (Foreword by)\nWe are happy to welcome the author of Why Music is Genetic, Jörn Bullerdiek for a discussion on the subject of genetics and music. \n\nThe presentation will be with live musical examples by Baroque composers John Dowland, Francesca Caccini and Henry Purcell, performed by Julie Comparini (voice) and Seth Demspey (lute). Julie will replace Christine who unfortunately is unable to join us in December. \n\n\n\n\nJulie Comparini studied cognitive science and linguistics at the University of California-Berkeley and early music singing at the Hochschule für Künste in Bremen, Germany. As a multimedia singer and performer, she builds bridges between genres and disciplines.\nwww.juliecomparini.com/en/\n \nFree admission. Book will be available.\n Biographical Note:Jörn Bullerdiek is a human geneticist currently working as scientific advisor at the Genetic and Immunology Testing Laboratory, Alicante, Spain. He is also a committed supporter of interdisciplinary collaborations, such as the one on which this book is based.\nChristine Süßmuth studied Early Music at the University of Arts in Bremen, Germany. As a soloist and ensemble singer, she knows exactly what she is talking about when it comes to musical technique, music history, and the joy of making music.\nDo you know why Johann Sebastian Bach was considered light-fingered? Or what you could do with a lock of Mozart's hair if you had it? These questions could lead you to an ancient mystery: Why do humans enjoy producing musical notes, as Darwin put it? Is this ability literally in our DNA, and if so, what is it doing there? The authors sailed dangerously close to the Sirens' Rock and joined Orpheus in meeting the sinister creatures of the underworld. They traced the path of sound waves from their source to the listener's brain and analyzed the genealogy of the Bach family and the song of zebra finches. They visited \"Scarborough Fair\" to buy parsley, sage, rosemary, and thyme. Eventually, they took the ferry to the \"Isle of Capri,\" referencing Frank Sinatra and the many other singers who have covered that song. Overall, the result is an entertaining and informative analysis of what makes music so fascinating and how this fascination is reflected in our genes from ancient Egypt to the present day.",
+      "description": "Due to circumstances out of our control, we are obligated to cancel the event.\n Contributor(s): Bullerdiek, Jörn (Author) , Süßmuth, Christine (Author) , Grönemeyer, Dietrich (Foreword by) , Darwin, Sarah (Foreword by)\nWe are happy to welcome the author of Why Music is Genetic, Jörn Bullerdiek for a discussion on the subject of genetics and music. \n\nThe presentation will be with live musical examples by Baroque composers John Dowland, Francesca Caccini and Henry Purcell, performed by Julie Comparini (voice) and Seth Demspey (lute). Julie will replace Christine who unfortunately is unable to join us in December. \n\n\n\n\nJulie Comparini studied cognitive science and linguistics at the University of California-Berkeley and early music singing at the Hochschule für Künste in Bremen, Germany. As a multimedia singer and performer, she builds bridges between genres and disciplines.\nwww.juliecomparini.com/en/\n \nFree admission. Book will be available.\n Biographical Note:Jörn Bullerdiek is a human geneticist currently working as scientific advisor at the Genetic and Immunology Testing Laboratory, Alicante, Spain. He is also a committed supporter of interdisciplinary collaborations, such as the one on which this book is based.\nChristine Süßmuth studied Early Music at the University of Arts in Bremen, Germany. As a soloist and ensemble singer, she knows exactly what she is talking about when it comes to musical technique, music history, and the joy of making music.\nDo you know why Johann Sebastian Bach was considered light-fingered? Or what you could do with a lock of Mozart's hair if you had it? These questions could lead you to an ancient mystery: Why do humans enjoy producing musical notes, as Darwin put it? Is this ability literally in our DNA, and if so, what is it doing there? The authors sailed dangerously close to the Sirens' Rock and joined Orpheus in meeting the sinister creatures of the underworld. They traced the path of sound waves from their source to the listener's brain and analyzed the genealogy of the Bach family and the song of zebra finches. They visited \"Scarborough Fair\" to buy parsley, sage, rosemary, and thyme. Eventually, they took the ferry to the \"Isle of Capri,\" referencing Frank Sinatra and the many other singers who have covered that song. Overall, the result is an entertaining and informative analysis of what makes music so fascinating and how this fascination is reflected in our genes from ancient Egypt to the present day.",
       "url": "https://librairieresonance.com/en/blogs/evenements/discussion-why-music-is-genetic",
       "info_url": "https://librairieresonance.com/en/blogs/evenements/discussion-why-music-is-genetic",
       "status": "CONFIRMED",
@@ -73,7 +59,7 @@
     },
     "9777f940c8212553d08b0f4e@montreal-poetry-calendar": {
       "source_id": "session-rewind-dj-poirier-il-ny-a-pas-de-sud",
-      "title": "SESSION REWIND - POIRIER IL N'Y A PAS DE SUD...",
+      "title": "SESSION REWIND #3 - POIRIER IL N'Y A PAS DE SUD...",
       "start": "2027-01-21T19:00:00-05:00",
       "end": "2027-01-21T21:00:00-05:00",
       "venue": "Librairie Résonance Bookstore, 40 Beaubien East, Montréal",

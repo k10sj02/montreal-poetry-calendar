@@ -7,69 +7,50 @@ X-WR-CALNAME:Montréal Poetry & Literature
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:2026 Read Quebec Book Fair – Poetry Lightning Round
-DTSTART;TZID=America/Toronto:20261206T123000
-DTEND;TZID=America/Toronto:20261206T143000
-DTSTAMP:20261207T085810Z
-UID:140af33c438e3cce2cecb0d5@montreal-poetry-calendar
-CATEGORIES:Poetry & Literature
-DESCRIPTION:Local poets will share tasty snippets from their new books in 
- a fun\, fast-paced and festive Lightning Round featuring some of the most
-  current Quebec poetry in English. Authors of new books and contributors t
- o the anthology On Occasion will give you just enough to whet your appetit
- e for more. Stay and get your new books signed after the event.\n\nFree @ 
- Casa d’Italia\n\nhttps://readquebec.ca/event/2026-read-quebec-book-fair/
- \n\nListing: https://wherepoetsread.ca/2026-read-quebec-book-fair-poetry-l
- ightning-round/\nMore information: https://readquebec.ca/event/2026-read-q
- uebec-book-fair/
-STATUS:CONFIRMED
-URL:https://readquebec.ca/event/2026-read-quebec-book-fair/
-X-MONTREAL-LITERARY-SOURCE:wherepoetsread
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Discussion - Why Music is Genetic
+SUMMARY:CANCELLED - Discussion - Why Music is Genetic
 DTSTART;TZID=America/Toronto:20261211T190000
 DTEND;TZID=America/Toronto:20261211T210000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:0f96a33d296e07a19a786341@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
-DESCRIPTION:Contributor(s): Bullerdiek\, Jörn (Author) \, Süßmuth\, Chr
- istine (Author) \, Grönemeyer\, Dietrich (Foreword by) \, Darwin\, Sarah 
- (Foreword by)\nWe are happy to welcome the author of Why Music is Genetic
- \, Jörn Bullerdiek for a discussion on the subject of genetics and music.
-  \n\nThe presentation will be with live musical examples by Baroque compo
- sers John Dowland\, Francesca Caccini and Henry Purcell\, performed by Jul
- ie Comparini (voice) and Seth Demspey (lute). Julie will replace Christine
-  who unfortunately is unable to join us in December. \n\n\n\n\nJulie Comp
- arini studied cognitive science and linguistics at the University of Calif
- ornia-Berkeley and early music singing at the Hochschule für Künste in B
- remen\, Germany. As a multimedia singer and performer\, she builds bridges
-  between genres and disciplines.\nwww.juliecomparini.com/en/\n \nFree adm
- ission. Book will be available.\n Biographical Note:Jörn Bullerdiek is a 
- human geneticist currently working as scientific advisor at the Genetic an
- d Immunology Testing Laboratory\, Alicante\, Spain. He is also a committed
-  supporter of interdisciplinary collaborations\, such as the one on which 
- this book is based.\nChristine Süßmuth studied Early Music at the Univer
- sity of Arts in Bremen\, Germany. As a soloist and ensemble singer\, she k
- nows exactly what she is talking about when it comes to musical technique
- \, music history\, and the joy of making music.\nDo you know why Johann Se
- bastian Bach was considered light-fingered? Or what you could do with a lo
- ck of Mozart's hair if you had it? These questions could lead you to an an
- cient mystery: Why do humans enjoy producing musical notes\, as Darwin put
-  it? Is this ability literally in our DNA\, and if so\, what is it doing t
- here? The authors sailed dangerously close to the Sirens' Rock and joined 
- Orpheus in meeting the sinister creatures of the underworld. They traced t
- he path of sound waves from their source to the listener's brain and analy
- zed the genealogy of the Bach family and the song of zebra finches. They v
- isited "Scarborough Fair" to buy parsley\, sage\, rosemary\, and thyme. Ev
- entually\, they took the ferry to the "Isle of Capri\," referencing Frank 
- Sinatra and the many other singers who have covered that song. Overall\, t
- he result is an entertaining and informative analysis of what makes music 
- so fascinating and how this fascination is reflected in our genes from anc
- ient Egypt to the present day.\n\nListing: https://librairieresonance.com/
- en/blogs/evenements/discussion-why-music-is-genetic\nMore information: htt
- ps://librairieresonance.com/en/blogs/evenements/discussion-why-music-is-ge
- netic
+DESCRIPTION:Due to circumstances out of our control\, we are obligated to 
+ cancel the event.\n Contributor(s): Bullerdiek\, Jörn (Author) \, Süßm
+ uth\, Christine (Author) \, Grönemeyer\, Dietrich (Foreword by) \, Darwin
+ \, Sarah (Foreword by)\nWe are happy to welcome the author of Why Music is
+  Genetic\, Jörn Bullerdiek for a discussion on the subject of genetics an
+ d music. \n\nThe presentation will be with live musical examples by Baroq
+ ue composers John Dowland\, Francesca Caccini and Henry Purcell\, performe
+ d by Julie Comparini (voice) and Seth Demspey (lute). Julie will replace C
+ hristine who unfortunately is unable to join us in December. \n\n\n\n\nJu
+ lie Comparini studied cognitive science and linguistics at the University 
+ of California-Berkeley and early music singing at the Hochschule für Kün
+ ste in Bremen\, Germany. As a multimedia singer and performer\, she builds
+  bridges between genres and disciplines.\nwww.juliecomparini.com/en/\n \n
+ Free admission. Book will be available.\n Biographical Note:Jörn Bullerdi
+ ek is a human geneticist currently working as scientific advisor at the Ge
+ netic and Immunology Testing Laboratory\, Alicante\, Spain. He is also a c
+ ommitted supporter of interdisciplinary collaborations\, such as the one o
+ n which this book is based.\nChristine Süßmuth studied Early Music at th
+ e University of Arts in Bremen\, Germany. As a soloist and ensemble singer
+ \, she knows exactly what she is talking about when it comes to musical te
+ chnique\, music history\, and the joy of making music.\nDo you know why Jo
+ hann Sebastian Bach was considered light-fingered? Or what you could do wi
+ th a lock of Mozart's hair if you had it? These questions could lead you t
+ o an ancient mystery: Why do humans enjoy producing musical notes\, as Dar
+ win put it? Is this ability literally in our DNA\, and if so\, what is it 
+ doing there? The authors sailed dangerously close to the Sirens' Rock and 
+ joined Orpheus in meeting the sinister creatures of the underworld. They t
+ raced the path of sound waves from their source to the listener's brain an
+ d analyzed the genealogy of the Bach family and the song of zebra finches.
+  They visited "Scarborough Fair" to buy parsley\, sage\, rosemary\, and th
+ yme. Eventually\, they took the ferry to the "Isle of Capri\," referencing
+  Frank Sinatra and the many other singers who have covered that song. Over
+ all\, the result is an entertaining and informative analysis of what makes
+  music so fascinating and how this fascination is reflected in our genes f
+ rom ancient Egypt to the present day.\n\nListing: https://librairieresonan
+ ce.com/en/blogs/evenements/discussion-why-music-is-genetic\nMore informati
+ on: https://librairieresonance.com/en/blogs/evenements/discussion-why-musi
+ c-is-genetic
 LOCATION:Librairie Résonance Bookstore\, 40 Beaubien East\, Montréal
 STATUS:CONFIRMED
 URL:https://librairieresonance.com/en/blogs/evenements/discussion-why-musi
@@ -80,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Création d'un livre pop-up - INSCRIRE LES ENFANTS UNIQUEMENT
 DTSTART;TZID=America/Toronto:20261213T140000
 DTEND;TZID=America/Toronto:20261213T160000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:0af9b05889b56a9ffe2cac6a@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -96,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Club de lecture
 DTSTART;TZID=America/Toronto:20261215T183000
 DTEND;TZID=America/Toronto:20261215T203000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:f4b2fe95de3d3650554ab296@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -112,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Des livres et des tasses
 DTSTART;TZID=America/Toronto:20261216T173000
 DTEND;TZID=America/Toronto:20261216T193000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:46e5c878106dfcb30e4a54c9@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -125,10 +106,10 @@ URL:https://lepointdevente.com/billets/p8u260916002
 X-MONTREAL-LITERARY-SOURCE:has-things
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SESSION REWIND - POIRIER IL N'Y A PAS DE SUD...
+SUMMARY:SESSION REWIND #3 - POIRIER IL N'Y A PAS DE SUD...
 DTSTART;TZID=America/Toronto:20270121T190000
 DTEND;TZID=America/Toronto:20270121T210000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:9777f940c8212553d08b0f4e@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Notez que la session aura lieu le 21 janvier (et non le 19 nov
@@ -163,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:Le Livre Magique
 DTSTART;TZID=America/Toronto:20270124T150000
 DTEND;TZID=America/Toronto:20270124T170000
-DTSTAMP:20261207T085810Z
+DTSTAMP:20261208T023618Z
 UID:404a4c255226bd42186e3880@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Ticketmaster (pinned venues: Fairmount Theatre\, Th
