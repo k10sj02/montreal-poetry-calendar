@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:CANCELLED - Discussion - Why Music is Genetic
 DTSTART;TZID=America/Toronto:20261211T190000
 DTEND;TZID=America/Toronto:20261211T210000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:0f96a33d296e07a19a786341@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Due to circumstances out of our control\, we are obligated to 
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Création d'un livre pop-up - INSCRIRE LES ENFANTS UNIQUEMENT
 DTSTART;TZID=America/Toronto:20261213T140000
 DTEND;TZID=America/Toronto:20261213T160000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:0af9b05889b56a9ffe2cac6a@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -74,10 +74,31 @@ URL:https://lepointdevente.com/billets/ut9261213002
 X-MONTREAL-LITERARY-SOURCE:has-things
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rencontre d'autrice · 5 à 7 littéraire à l'occasion de la sort
+ ie du recueil « Une vie ordinaire » de Jeanne C.
+DTSTART;TZID=America/Toronto:20261213T170000
+DTEND;TZID=America/Toronto:20261213T190000
+DTSTAMP:20261212T095604Z
+UID:9fdec79963781a798445ffe3@montreal-poetry-calendar
+CATEGORIES:Poetry & Literature
+DESCRIPTION:Listed by Eventbrite — Montréal directory. Data: Has Things
+  (hasthings.com).\n\nListing: https://montreal.hasthings.com/events/rencon
+ tre-d-autrice-5-a-7-litteraire-a-l-occasion-de-la-sortie-du-recueil-une-vi
+ \nMore information: https://www.eventbrite.ca/e/rencontre-dautrice-5-a-7-l
+ itteraire-a-loccasion-de-la-sortie-du-recueil-une-vie-ordinaire-de-jeanne-
+ tickets-2006330428320
+LOCATION:La Brassée
+STATUS:CONFIRMED
+URL:https://www.eventbrite.ca/e/rencontre-dautrice-5-a-7-litteraire-a-locc
+ asion-de-la-sortie-du-recueil-une-vie-ordinaire-de-jeanne-tickets-20063304
+ 28320
+X-MONTREAL-LITERARY-SOURCE:has-things
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Club de lecture
 DTSTART;TZID=America/Toronto:20261215T183000
 DTEND;TZID=America/Toronto:20261215T203000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:f4b2fe95de3d3650554ab296@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -93,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Des livres et des tasses
 DTSTART;TZID=America/Toronto:20261216T173000
 DTEND;TZID=America/Toronto:20261216T193000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:46e5c878106dfcb30e4a54c9@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -109,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:SESSION REWIND #3 - POIRIER IL N'Y A PAS DE SUD...
 DTSTART;TZID=America/Toronto:20270121T190000
 DTEND;TZID=America/Toronto:20270121T210000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:9777f940c8212553d08b0f4e@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Notez que la session aura lieu le 21 janvier (et non le 19 nov
@@ -144,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:Le Livre Magique
 DTSTART;TZID=America/Toronto:20270124T150000
 DTEND;TZID=America/Toronto:20270124T170000
-DTSTAMP:20261211T154925Z
+DTSTAMP:20261212T095604Z
 UID:404a4c255226bd42186e3880@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Ticketmaster (pinned venues: Fairmount Theatre\, Th

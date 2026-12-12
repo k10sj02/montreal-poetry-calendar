@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:49:25.650684-05:00",
+  "updated": "2026-12-12T04:56:04.913531-05:00",
   "events": {
     "0f96a33d296e07a19a786341@montreal-poetry-calendar": {
       "source_id": "discussion-why-music-is-genetic",
@@ -24,6 +24,20 @@
       "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/creation-d-un-livre-pop-up-inscrire-les-enfants-uniquement",
       "info_url": "https://lepointdevente.com/billets/ut9261213002",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "9fdec79963781a798445ffe3@montreal-poetry-calendar": {
+      "source_id": "d9bdb0dc-f617-4a1e-8119-b5761ddef382",
+      "title": "Rencontre d'autrice · 5 à 7 littéraire à l'occasion de la sortie du recueil « Une vie ordinaire » de Jeanne C.",
+      "start": "2026-12-13T17:00:00-05:00",
+      "end": "2026-12-13T19:00:00-05:00",
+      "venue": "La Brassée",
+      "description": "Listed by Eventbrite — Montréal directory. Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/rencontre-d-autrice-5-a-7-litteraire-a-l-occasion-de-la-sortie-du-recueil-une-vi",
+      "info_url": "https://www.eventbrite.ca/e/rencontre-dautrice-5-a-7-litteraire-a-loccasion-de-la-sortie-du-recueil-une-vie-ordinaire-de-jeanne-tickets-2006330428320",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
