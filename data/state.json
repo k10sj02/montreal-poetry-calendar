@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:18:35.553891-05:00",
+  "updated": "2026-12-14T09:55:26.540569-05:00",
   "events": {
     "f4b2fe95de3d3650554ab296@montreal-poetry-calendar": {
       "source_id": "87ba6e62-ef8c-40fd-a49b-f4c233d094ce",
@@ -66,10 +66,10 @@
       "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/creation-d-un-livre-pop-up-inscrire-les-enfants-uniquement",
       "info_url": "https://lepointdevente.com/billets/ut9261213002",
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "source": "has-things",
       "category": "Poetry & Literature",
-      "missing_runs": 1
+      "missing_runs": 2
     },
     "9fdec79963781a798445ffe3@montreal-poetry-calendar": {
       "source_id": "d9bdb0dc-f617-4a1e-8119-b5761ddef382",
@@ -80,10 +80,10 @@
       "description": "Listed by Eventbrite — Montréal directory. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/rencontre-d-autrice-5-a-7-litteraire-a-l-occasion-de-la-sortie-du-recueil-une-vi",
       "info_url": "https://www.eventbrite.ca/e/rencontre-dautrice-5-a-7-litteraire-a-loccasion-de-la-sortie-du-recueil-une-vie-ordinaire-de-jeanne-tickets-2006330428320",
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "source": "has-things",
       "category": "Poetry & Literature",
-      "missing_runs": 1
+      "missing_runs": 2
     }
   }
 }
