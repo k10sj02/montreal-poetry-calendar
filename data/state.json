@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:49:54.750360-05:00",
+  "updated": "2026-12-16T16:24:48.507095-05:00",
   "events": {
     "46e5c878106dfcb30e4a54c9@montreal-poetry-calendar": {
       "source_id": "b53584c0-01e6-4c7a-8189-fb1fc0cb9671",
@@ -80,10 +80,10 @@
       "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/club-de-lecture",
       "info_url": "https://lepointdevente.com/billets/ut9260929001",
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "source": "has-things",
       "category": "Poetry & Literature",
-      "missing_runs": 1
+      "missing_runs": 2
     }
   }
 }
