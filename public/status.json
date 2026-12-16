@@ -1,20 +1,19 @@
 {
-  "generated": "2026-12-15T09:26:56.868855-05:00",
-  "count": 5,
+  "generated": "2026-12-16T03:49:54.750360-05:00",
+  "count": 6,
   "cancelled": 0,
   "sources_ok": [
     "cult-mtl",
     "has-things",
-    "librairie-resonance",
-    "wherepoetsread"
+    "librairie-resonance"
   ],
   "errors": {
+    "wherepoetsread": "Client error '403 Forbidden' for url 'https://wherepoetsread.ca/wp-json/wp/v2/posts?per_page=100&orderby=date&order=desc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "jays-list": "'str' object has no attribute 'get'"
   },
   "sources": [
     "https://cultmtl.com/event_listing_category/literary/",
     "https://montreal.hasthings.com/",
-    "https://librairieresonance.com/en/pages/evenements",
-    "https://wherepoetsread.ca/"
+    "https://librairieresonance.com/en/pages/evenements"
   ]
 }
