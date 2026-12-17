@@ -7,26 +7,10 @@ X-WR-CALNAME:Montréal Poetry & Literature
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Club de lecture
-DTSTART;TZID=America/Toronto:20261215T183000
-DTEND;TZID=America/Toronto:20261215T203000
-DTSTAMP:20261216T212448Z
-UID:f4b2fe95de3d3650554ab296@montreal-poetry-calendar
-CATEGORIES:Poetry & Literature
-DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
- (weeks 4-6). Data: Has Things (hasthings.com).\n\nListing: https://montrea
- l.hasthings.com/events/club-de-lecture\nMore information: https://lepointd
- evente.com/billets/ut9260929001
-LOCATION:Centre Sanaaq
-STATUS:CANCELLED
-URL:https://lepointdevente.com/billets/ut9260929001
-X-MONTREAL-LITERARY-SOURCE:has-things
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Des livres et des tasses
 DTSTART;TZID=America/Toronto:20261216T173000
 DTEND;TZID=America/Toronto:20261216T193000
-DTSTAMP:20261216T212448Z
+DTSTAMP:20261217T063915Z
 UID:46e5c878106dfcb30e4a54c9@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal\, Lepointdevente Montréal 
@@ -42,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Club de lecture de BD féministe
 DTSTART;TZID=America/Toronto:20270112T180000
 DTEND;TZID=America/Toronto:20270112T200000
-DTSTAMP:20261216T212448Z
+DTSTAMP:20261217T063915Z
 UID:ad06f340ec8165609d96aafb@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Thin
@@ -58,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:Des livres et des tasses
 DTSTART;TZID=America/Toronto:20270113T173000
 DTEND;TZID=America/Toronto:20270113T193000
-DTSTAMP:20261216T212448Z
+DTSTAMP:20261217T063915Z
 UID:c4cebf5a887fe8373dbb42b7@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Thin
@@ -74,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:SESSION REWIND #3 - POIRIER IL N'Y A PAS DE SUD...
 DTSTART;TZID=America/Toronto:20270121T190000
 DTEND;TZID=America/Toronto:20270121T210000
-DTSTAMP:20261216T212448Z
+DTSTAMP:20261217T063915Z
 UID:9777f940c8212553d08b0f4e@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Notez que la session aura lieu le 21 janvier (et non le 19 nov
@@ -109,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Le Livre Magique
 DTSTART;TZID=America/Toronto:20270124T150000
 DTEND;TZID=America/Toronto:20270124T170000
-DTSTAMP:20261216T212448Z
+DTSTAMP:20261217T063915Z
 UID:404a4c255226bd42186e3880@montreal-poetry-calendar
 CATEGORIES:Poetry & Literature
 DESCRIPTION:Listed by Ticketmaster (pinned venues: Fairmount Theatre\, Th

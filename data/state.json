@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-16T16:24:48.507095-05:00",
+  "updated": "2026-12-17T01:39:15.242588-05:00",
   "events": {
-    "46e5c878106dfcb30e4a54c9@montreal-poetry-calendar": {
-      "source_id": "b53584c0-01e6-4c7a-8189-fb1fc0cb9671",
-      "title": "Des livres et des tasses",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T19:30:00-05:00",
-      "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
-      "info_url": "https://lepointdevente.com/billets/p8u260916002",
-      "status": "CONFIRMED",
-      "source": "has-things",
-      "category": "Poetry & Literature",
-      "missing_runs": 0
-    },
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
       "title": "Club de lecture de BD féministe",
@@ -71,19 +57,19 @@
       "category": "Poetry & Literature",
       "missing_runs": 0
     },
-    "f4b2fe95de3d3650554ab296@montreal-poetry-calendar": {
-      "source_id": "87ba6e62-ef8c-40fd-a49b-f4c233d094ce",
-      "title": "Club de lecture",
-      "start": "2026-12-15T18:30:00-05:00",
-      "end": "2026-12-15T20:30:00-05:00",
-      "venue": "Centre Sanaaq",
+    "46e5c878106dfcb30e4a54c9@montreal-poetry-calendar": {
+      "source_id": "b53584c0-01e6-4c7a-8189-fb1fc0cb9671",
+      "title": "Des livres et des tasses",
+      "start": "2026-12-16T17:30:00-05:00",
+      "end": "2026-12-16T19:30:00-05:00",
+      "venue": "Bibliothèque Maisonneuve",
       "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/club-de-lecture",
-      "info_url": "https://lepointdevente.com/billets/ut9260929001",
-      "status": "CANCELLED",
+      "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
+      "info_url": "https://lepointdevente.com/billets/p8u260916002",
+      "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
-      "missing_runs": 2
+      "missing_runs": 1
     }
   }
 }
