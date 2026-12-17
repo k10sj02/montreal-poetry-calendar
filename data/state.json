@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:47:59.785916-05:00",
+  "updated": "2026-12-17T17:30:33.233039-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -24,6 +24,20 @@
       "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
       "info_url": "https://lepointdevente.com/billets/p8u260916002",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "b31c49718ea68ca9309f8180@montreal-poetry-calendar": {
+      "source_id": "37fa1b6d-64f0-43ac-99e9-ddb746dd3510",
+      "title": "Club de lecture de théâtre - La suspension consentie de l'incrédulité",
+      "start": "2027-01-18T19:00:00-05:00",
+      "end": "2027-01-18T21:00:00-05:00",
+      "venue": "Bibliothèque Saul-Bellow",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/club-de-lecture-de-theatre-la-suspension-consentie-de-l-incredulite",
+      "info_url": "https://lepointdevente.com/billets/ev3270118001",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
@@ -56,20 +70,6 @@
       "source": "has-things",
       "category": "Poetry & Literature",
       "missing_runs": 0
-    },
-    "46e5c878106dfcb30e4a54c9@montreal-poetry-calendar": {
-      "source_id": "b53584c0-01e6-4c7a-8189-fb1fc0cb9671",
-      "title": "Des livres et des tasses",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T19:30:00-05:00",
-      "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
-      "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
-      "info_url": "https://lepointdevente.com/billets/p8u260916002",
-      "status": "CANCELLED",
-      "source": "has-things",
-      "category": "Poetry & Literature",
-      "missing_runs": 2
     }
   }
 }
