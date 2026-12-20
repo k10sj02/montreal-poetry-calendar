@@ -1,18 +1,17 @@
 {
-  "generated": "2026-12-19T16:42:00.384324-05:00",
+  "generated": "2026-12-20T00:40:11.175305-05:00",
   "count": 5,
   "cancelled": 0,
   "sources_ok": [
-    "cult-mtl",
     "has-things",
     "librairie-resonance",
     "wherepoetsread"
   ],
   "errors": {
-    "jays-list": "'str' object has no attribute 'get'"
+    "jays-list": "'str' object has no attribute 'get'",
+    "cult-mtl": "Server error '503 Service Unavailable' for url 'https://cultmtl.com/wp-json/wp/v2/event_listing?per_page=100&event_listing_category=40482'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
   },
   "sources": [
-    "https://cultmtl.com/event_listing_category/literary/",
     "https://montreal.hasthings.com/",
     "https://librairieresonance.com/en/pages/evenements",
     "https://wherepoetsread.ca/"
