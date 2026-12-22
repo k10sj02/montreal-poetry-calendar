@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:00:32.508047-05:00",
+  "updated": "2026-12-22T09:38:53.248833-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -7,7 +7,7 @@
       "start": "2027-01-12T18:00:00-05:00",
       "end": "2027-01-12T20:00:00-05:00",
       "venue": "Bibliothèque Henri-Bourassa",
-      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/club-de-lecture-de-bd-feministe-2027-01-12",
       "info_url": "https://lepointdevente.com/billets/8zy270112001",
       "status": "CONFIRMED",
@@ -66,6 +66,20 @@
       "description": "Listed by Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium), Ticketmaster Discovery — Montréal. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/le-livre-magique",
       "info_url": "https://www.ticketmaster.ca/le-livre-magique-brossard-quebec-01-24-2027/event/3100648E919638F6",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "b6c54a11c44f3ec758a5408e@montreal-poetry-calendar": {
+      "source_id": "15fb783c-53cf-4a81-8b4b-3b3945043b8a",
+      "title": "Rencontre d'auteur avec Véronique Marcotte",
+      "start": "2027-02-02T19:00:00-05:00",
+      "end": "2027-02-02T21:00:00-05:00",
+      "venue": "Bibliothèque Le Prévost",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/rencontre-d-auteur-avec-veronique-marcotte",
+      "info_url": "https://lepointdevente.com/billets/5u1270202001",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
