@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:34:00.048587-05:00",
+  "updated": "2026-12-23T09:23:04.004627-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -7,7 +7,7 @@
       "start": "2027-01-12T18:00:00-05:00",
       "end": "2027-01-12T20:00:00-05:00",
       "venue": "Bibliothèque Henri-Bourassa",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "description": "Listed by Lepointdevente Montréal. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/club-de-lecture-de-bd-feministe-2027-01-12",
       "info_url": "https://lepointdevente.com/billets/8zy270112001",
       "status": "CONFIRMED",
@@ -21,7 +21,7 @@
       "start": "2027-01-13T17:30:00-05:00",
       "end": "2027-01-13T19:30:00-05:00",
       "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
       "info_url": "https://lepointdevente.com/billets/p8u260916002",
       "status": "CONFIRMED",
@@ -66,6 +66,20 @@
       "description": "Listed by Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium), Ticketmaster Discovery — Montréal. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/le-livre-magique",
       "info_url": "https://www.ticketmaster.ca/le-livre-magique-brossard-quebec-01-24-2027/event/3100648E919638F6",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "d83f1629e3bc638a32f87139@montreal-poetry-calendar": {
+      "source_id": "757801d4-1dd3-4773-8244-2c8aa3856b35",
+      "title": "Club de lecture de BD féministe",
+      "start": "2027-02-02T18:00:00-05:00",
+      "end": "2027-02-02T20:00:00-05:00",
+      "venue": "Bibliothèque Henri-Bourassa",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/club-de-lecture-de-bd-feministe-2027-01-12",
+      "info_url": "https://lepointdevente.com/billets/8zy270112001",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
