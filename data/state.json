@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:36:20.139316-05:00",
+  "updated": "2026-12-27T08:59:40.727636-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -94,6 +94,20 @@
       "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/rencontre-d-auteur-avec-veronique-marcotte",
       "info_url": "https://lepointdevente.com/billets/5u1270202001",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "9fb72602d692bdc11a39db7d@montreal-poetry-calendar": {
+      "source_id": "4975d368-0315-4537-a00c-5bdc6d9aae1b",
+      "title": "Atelier de poésie Récit'Elle",
+      "start": "2027-02-06T13:30:00-05:00",
+      "end": "2027-02-06T15:30:00-05:00",
+      "venue": "Centre Sanaaq",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/atelier-de-poesie-recit-elle",
+      "info_url": "https://lepointdevente.com/billets/ut9270206002",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
