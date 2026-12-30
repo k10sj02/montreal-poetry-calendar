@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:19:28.980952-05:00",
+  "updated": "2026-12-30T14:55:13.241430-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -21,7 +21,7 @@
       "start": "2027-01-13T17:30:00-05:00",
       "end": "2027-01-13T19:30:00-05:00",
       "venue": "Bibliothèque Maisonneuve",
-      "description": "Listed by Lepointdevente Montréal, Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "description": "Listed by Lepointdevente Montréal. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
       "info_url": "https://lepointdevente.com/billets/p8u260916002",
       "status": "CONFIRMED",
@@ -113,6 +113,34 @@
       "category": "Poetry & Literature",
       "missing_runs": 0
     },
+    "561ec1fa07cadff9c60473a7@montreal-poetry-calendar": {
+      "source_id": "b1a5a157-0803-421a-b2f8-f98dccc47a4a",
+      "title": "Des livres et des tasses",
+      "start": "2027-02-10T17:30:00-05:00",
+      "end": "2027-02-10T19:30:00-05:00",
+      "venue": "Bibliothèque Maisonneuve",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/des-livres-et-des-tasses-2026-10-21",
+      "info_url": "https://lepointdevente.com/billets/p8u260916002",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "5adb0f28471ed14d439e5c7a@montreal-poetry-calendar": {
+      "source_id": "d4e6013d-599f-4cc7-a706-264455364a7f",
+      "title": "Club de lecture - Le silence des vaincues par Pat Barker",
+      "start": "2027-02-10T18:30:00-05:00",
+      "end": "2027-02-10T20:30:00-05:00",
+      "venue": "Espace 360, Maison-des-Marins",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/club-de-lecture-le-silence-des-vaincues-par-pat-barker",
+      "info_url": "https://lepointdevente.com/billets/gsw270210001",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
     "9777f940c8212553d08b0f4e@montreal-poetry-calendar": {
       "source_id": "session-rewind-dj-poirier-il-ny-a-pas-de-sud",
       "title": "SESSION REWIND #3 - POIRIER IL N'Y A PAS DE SUD...",
@@ -125,7 +153,7 @@
       "status": "CANCELLED",
       "source": "librairie-resonance",
       "category": "Poetry & Literature",
-      "missing_runs": 3
+      "missing_runs": 4
     }
   }
 }
