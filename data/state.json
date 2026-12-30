@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:29:26.468205-05:00",
+  "updated": "2026-12-30T02:19:28.980952-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -52,6 +52,20 @@
       "description": "Listed by Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium), Ticketmaster Discovery — Montréal. Data: Has Things (hasthings.com).",
       "url": "https://montreal.hasthings.com/events/le-livre-magique",
       "info_url": "https://www.ticketmaster.ca/le-livre-magique-brossard-quebec-01-24-2027/event/3100648E919638F6",
+      "status": "CONFIRMED",
+      "source": "has-things",
+      "category": "Poetry & Literature",
+      "missing_runs": 0
+    },
+    "c094342a3389fdd6a5c6fef3@montreal-poetry-calendar": {
+      "source_id": "f8b61691-a4d7-4892-8d8f-c48e3a85a824",
+      "title": "Club de lecture",
+      "start": "2027-01-26T18:30:00-05:00",
+      "end": "2027-01-26T20:30:00-05:00",
+      "venue": "Centre Sanaaq",
+      "description": "Listed by Lepointdevente Montréal (weeks 4-6). Data: Has Things (hasthings.com).",
+      "url": "https://montreal.hasthings.com/events/club-de-lecture-2027-01-26",
+      "info_url": "https://lepointdevente.com/billets/ut9270126001",
       "status": "CONFIRMED",
       "source": "has-things",
       "category": "Poetry & Literature",
@@ -111,7 +125,7 @@
       "status": "CANCELLED",
       "source": "librairie-resonance",
       "category": "Poetry & Literature",
-      "missing_runs": 2
+      "missing_runs": 3
     }
   }
 }
