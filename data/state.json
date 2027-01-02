@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:31:08.826878-05:00",
+  "updated": "2027-01-02T02:11:31.696165-05:00",
   "events": {
     "ad06f340ec8165609d96aafb@montreal-poetry-calendar": {
       "source_id": "5411836f-6ee8-4973-871b-551809a4895c",
@@ -59,7 +59,7 @@
     },
     "c094342a3389fdd6a5c6fef3@montreal-poetry-calendar": {
       "source_id": "f8b61691-a4d7-4892-8d8f-c48e3a85a824",
-      "title": "Club de lecture",
+      "title": "Club de lecture - littératures de l'imaginaire",
       "start": "2027-01-26T18:30:00-05:00",
       "end": "2027-01-26T20:30:00-05:00",
       "venue": "Centre Sanaaq",
@@ -115,7 +115,7 @@
     },
     "b738081b16069d22d8bf5ca3@montreal-poetry-calendar": {
       "source_id": "8bd5469e-c8c9-414d-9288-6c7c69e00d41",
-      "title": "Club de lecture",
+      "title": "Club de lecture - littératures de l'imaginaire",
       "start": "2027-02-09T18:30:00-05:00",
       "end": "2027-02-09T20:30:00-05:00",
       "venue": "Centre Sanaaq",
@@ -167,7 +167,7 @@
       "status": "CANCELLED",
       "source": "librairie-resonance",
       "category": "Poetry & Literature",
-      "missing_runs": 8
+      "missing_runs": 9
     }
   }
 }
